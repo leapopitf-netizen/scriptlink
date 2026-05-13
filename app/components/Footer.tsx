@@ -1,10 +1,19 @@
-const GithubIcon = () => (
-  <svg
-    width="22"
-    height="22"
-    viewBox="0 0 24 24"
-    fill="currentColor"
-  >
-    <path d="M12 .5C5.7.5.7 5.7.7 12.3c0 5.2 3.4 9.6 8.1 11.1.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.8 2.2 3.2 1.6.1-.7.4-1.2.7-1.5-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.3-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.4 1.2 1-.3 2.1-.4 3.2-.4s2.2.1 3.2.4c2.4-1.5 3.4-1.2 3.4-1.2.6 1.7.2 3 .1 3.3.7.9 1.2 2 1.2 3.3 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1 .8 2v3c0 .3.2.7.8.6 4.7-1.5 8.1-5.9 8.1-11.1C23.3 5.7 18.3.5 12 .5z"/>
-  </svg>
-);
+"use client";
+
+import { Linkedin, Twitter, Mail } from "lucide-react"; // 👈 ICI
+
+export default function Footer() {
+  return (
+    <footer className="p-6 bg-[#111] text-white flex justify-between">
+      
+      <p>© ScriptLink</p>
+
+      <div className="flex gap-4">
+        <Linkedin />
+        <Twitter />
+        <Mail />
+      </div>
+
+    </footer>
+  );
+}
